@@ -4,7 +4,7 @@
   "description": "An end2end example node program to demonstrate using node.js SDK APIs",
   "main": "end2end.js",
   "scripts": {
-    "start": "node end2end.js"
+    "start": "node init && node end2end.js"
   },
   "keywords": [
     "fabric-client sample app",
